@@ -1,4 +1,4 @@
-
+<img width="1000" height="212" alt="image" src="https://github.com/user-attachments/assets/921cffba-02b6-4e59-be55-b19cdcf02168" />
 <h1 align="center">Hi 👋, I'm Soham</h1>
 <h3 align="center">Computer Science Student | Aspiring Data Analyst | Data Science Enthusiast</h3>
 
@@ -20,15 +20,17 @@
 
 ---
 
-## 🛠️ Languages and Tools
+
+<h2>🛠️ Languages and Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,react,mysql,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,react,mysql,git,github,vscode,sklearn,jupyter" />
 </p>
 
-**Data Analytics Tools:** Power BI | SQL | Pandas | NumPy
-
----
+<p align="center">
+  <strong>Data Analytics & Visualization:</strong><br/>
+  Power BI | SQL | Pandas | NumPy | Matplotlib | Seaborn | Excel
+</p>
 
 ## 🚀 Featured Projects
 
@@ -50,14 +52,21 @@ An end-to-end data analytics project focused on customer purchasing patterns and
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=soham-2056&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soham-2056&layout=compact&theme=default&hide_border=true" height="165" />
+  <img src="./profile/stats.svg" height="165" />
+  <img src="./profile/top-langs.svg" height="165" />
 </p>
 
 ---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=soham-2056&theme=default&hide_border=true" />
+</p>
+
 
 ## 🔥 Contribution Streak
 
