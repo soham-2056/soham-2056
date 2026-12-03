@@ -36,7 +36,7 @@
 
 A full-stack dashboard for collecting, managing and visualizing business listing data.
 
-**Technologies:** React, Python, FastAPI, MySQL, Recharts.
+**Technologies:** React, Python, MySQL, Recharts.
 
 🔗 [View Project](https://github.com/soham-2056/business-listings-dashboard)
 
@@ -73,7 +73,7 @@ An end-to-end data analytics project focused on customer purchasing patterns and
   <a href="https://github.com/soham-2056">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://www.linkedin.com/in/soham-gandhi-461a69326/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
