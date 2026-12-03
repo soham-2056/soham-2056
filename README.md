@@ -1,4 +1,3 @@
-![Profile Banner](https://github.com/user-attachments/assets/921cffba-02b6-4e59-be55-b19cdcf02168)
 
 <h1 align="center">Hi 👋, I'm Soham</h1>
 <h3 align="center">Computer Science Student | Aspiring Data Analyst | Data Science Enthusiast</h3>
